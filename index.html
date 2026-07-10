@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Expense & Budget Visualizer — track your daily spending with charts, categories, and local storage persistence." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Expense &amp; Budget Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Global error banner -->
+  <div id="error-banner" role="alert" hidden>
+    <span id="error-message"></span>
+    <button type="button" id="error-close" aria-label="Dismiss error">✕</button>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">💸</span>
+        <h1>Budget<span class="accent">Viz</span></h1>
+      </div>
+      <div class="header-controls">
+        <!-- Optional: Dark/Light mode toggle -->
+        <button id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Balance Display -->
+    <section id="balance-display" aria-label="Total balance">
+      <div class="balance-card">
+        <div class="balance-label">Total Spent</div>
+        <div class="balance-amount-wrap">
+          <span class="balance-currency">Rp</span>
+          <span id="balance-amount">0.00</span>
+        </div>
+        <div class="balance-meta">
+          <span id="balance-count">0 transactions</span>
+          <!-- Optional: spending limit indicator -->
+          <span id="limit-indicator" hidden></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional: Monthly Summary Toggle -->
+    <section id="monthly-summary-section" hidden aria-label="Monthly summary">
+      <div class="section-header">
+        <h2>Monthly Summary</h2>
+        <button id="close-monthly" class="btn-icon" aria-label="Close monthly summary">✕</button>
+      </div>
+      <div id="monthly-summary-grid"></div>
+    </section>
+
+    <div class="main-grid">
+
+      <!-- Input Form -->
+      <section class="card" aria-label="Add a transaction">
+        <div class="section-header">
+          <h2>New Transaction</h2>
+        </div>
+        <form id="transaction-form" novalidate>
+
+          <div class="form-group">
+            <label for="item-name">Item Name</label>
+            <input
+              type="text"
+              id="item-name"
+              name="item-name"
+              maxlength="100"
+              autocomplete="off"
+              aria-describedby="item-name-error char-counter"
+              placeholder="e.g. Coffee, Bus fare…"
+            />
+            <span class="field-error" id="item-name-error" role="alert" aria-live="polite"></span>
+            <span id="char-counter" aria-live="polite" hidden>0 / 100</span>
+          </div>
+
+          <div class="form-group">
+            <label for="amount">Amount (Rp)</label>
+            <input
+              type="number"
+              id="amount"
+              name="amount"
+              min="0.01"
+              max="999999999.99"
+              step="0.01"
+              aria-describedby="amount-error"
+              placeholder="0.00"
+            />
+            <span class="field-error" id="amount-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category</label>
+            <div class="category-row">
+              <select id="category" name="category" aria-describedby="category-error">
+                <option value="">Select a category</option>
+                <option value="Food">🍔 Food</option>
+                <option value="Transport">🚌 Transport</option>
+                <option value="Fun">🎉 Fun</option>
+                <!-- Custom categories inserted here by JS -->
+              </select>
+              <!-- Optional: Add custom category -->
+              <button type="button" id="add-category-btn" class="btn-icon" title="Add custom category" aria-label="Add custom category">+</button>
+            </div>
+            <span class="field-error" id="category-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Custom category input (hidden by default) -->
+          <div class="form-group" id="custom-category-group" hidden>
+            <label for="custom-category-input">Custom Category Name</label>
+            <div class="custom-cat-row">
+              <input type="text" id="custom-category-input" maxlength="40" placeholder="e.g. Healthcare" autocomplete="off" />
+              <button type="button" id="save-category-btn" class="btn-secondary">Save</button>
+            </div>
+          </div>
+
+          <!-- Optional: Spending limit -->
+          <div class="form-group" id="limit-group">
+            <label for="spending-limit">Spending Limit (Rp) <span class="optional-label">optional</span></label>
+            <input
+              type="number"
+              id="spending-limit"
+              name="spending-limit"
+              min="1"
+              step="1"
+              placeholder="e.g. 500000"
+            />
+          </div>
+
+          <button type="submit" id="add-btn">
+            <span>Add Transaction</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Spending Pie Chart -->
+      <section class="card" id="chart-container" aria-label="Spending by category">
+        <div class="section-header">
+          <h2>Spending by Category</h2>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="spending-chart" role="img" aria-label="Pie chart showing spending distribution by category"></canvas>
+          <div id="chart-fallback" hidden aria-label="Chart data as text">
+            <p>Chart unavailable. Per-category totals:</p>
+            <ul id="chart-fallback-list"></ul>
+          </div>
+          <p id="chart-empty" class="chart-empty-msg">Add transactions to see the chart.</p>
+        </div>
+        <div id="chart-legend"></div>
+      </section>
+
+    </div><!-- /.main-grid -->
+
+    <!-- Transaction List -->
+    <section class="card" aria-label="Transaction history">
+      <div class="section-header">
+        <h2>Transactions</h2>
+        <div class="list-controls">
+          <!-- Optional: Sort controls -->
+          <label for="sort-select" class="sr-only">Sort by</label>
+          <select id="sort-select" aria-label="Sort transactions">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="amount-desc">Amount ↓</option>
+            <option value="amount-asc">Amount ↑</option>
+            <option value="category">Category A–Z</option>
+          </select>
+          <!-- Optional: Monthly summary button -->
+          <button type="button" id="show-monthly-btn" class="btn-secondary" title="Monthly summary">📅 Monthly</button>
+        </div>
+      </div>
+      <ul id="transaction-list" role="list">
+        <li id="empty-state">No transactions yet. Add one above to get started.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>BudgetViz &copy; 2025 — Data stored locally in your browser</p>
+  </footer>
+
+  <!-- Chart.js CDN with local fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script>
+    if (typeof Chart === 'undefined') {
+      document.write('<script src="js/vendor/chart.umd.min.js"><\/script>');
+    }
+  </script>
+
+  <!-- Application -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>

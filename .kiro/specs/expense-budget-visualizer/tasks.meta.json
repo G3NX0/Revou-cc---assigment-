@@ -1,0 +1,342 @@
+{
+  "pbtResults": {
+    "2.3 Write property test for `StorageManager` persistence round-trip (`tests/unit/storage.test.js`)": {
+      "status": "passed",
+      "lastRunTimestamp": 1783604458761
+    }
+  },
+  "executionHistory": {
+    "1. Scaffold project files and HTML structure": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603079145
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603096474
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603438276
+      }
+    ],
+    "2.1 Implement `StorageManager.load()`, `_persist()`, `add()`, and `remove()` in `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603079971
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603444805
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603732595
+      }
+    ],
+    "2.2 Write unit tests for `StorageManager` (`tests/unit/storage.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080102
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603753140
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783604554138
+      }
+    ],
+    "2.3 Write property test for `StorageManager` persistence round-trip (`tests/unit/storage.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080185
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603760035
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783604560841
+      }
+    ],
+    "3.1 Implement `Validator.validate()`, `isValidAmount()`, `isValidItemName()`, and `isValidCategory()` in `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080313
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603450798
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603739647
+      }
+    ],
+    "3.2 Write unit tests for `Validator` (`tests/unit/validator.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080386
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603766382
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783604568226
+      }
+    ],
+    "3.3 Write property test for valid input acceptance (`tests/unit/validator.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080467
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603773999
+      }
+    ],
+    "3.4 Write property test for invalid input rejection (`tests/unit/validator.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080536
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603781771
+      }
+    ],
+    "4.1 Implement `calculateBalance()` helper and `Renderer.renderBalance()` in `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080652
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603456894
+      },
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603745913
+      }
+    ],
+    "4.2 Write unit tests for balance calculation (`tests/unit/balance.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080730
+      }
+    ],
+    "4.3 Write property test for balance sum (`tests/unit/balance.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080804
+      }
+    ],
+    "4.4 Implement `Renderer.renderList()` in `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080896
+      }
+    ],
+    "4.5 Write unit tests for `Renderer.renderList()` (`tests/unit/renderer.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603080970
+      }
+    ],
+    "4.6 Write property test for rendered list completeness (`tests/unit/renderer.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081044
+      }
+    ],
+    "5. Checkpoint — core modules complete": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081117
+      }
+    ],
+    "6.1 Implement `aggregateByCategory()`, `getColor()`, `initChart()`, and `Renderer.renderChart()` in `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081197
+      }
+    ],
+    "6.2 Write unit tests for chart aggregation (`tests/unit/chart.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081289
+      }
+    ],
+    "6.3 Write property test for chart proportions (`tests/unit/chart.test.js`)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081354
+      }
+    ],
+    "7. Implement `Renderer.showValidationErrors()`, `clearForm()`, `showError()`, and `clearError()`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081430
+      }
+    ],
+    "8.1 Implement `Renderer.render(transactions)` as a single call to `renderBalance()`, `renderList()`, and `renderChart()`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081529
+      }
+    ],
+    "8.2 Implement the coordination IIFE at the bottom of `js/app.js`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081632
+      }
+    ],
+    "9. Checkpoint — full app wired together": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081705
+      }
+    ],
+    "10.1 Test full add flow: form submit → validation → `StorageManager.add()` → `Renderer.render()` → DOM reflects new transaction, updated balance, updated chart labels": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081787
+      }
+    ],
+    "10.2 Test full delete flow: delete button click → `confirm()` → `StorageManager.remove()` → `Renderer.render()` → DOM no longer contains deleted item, balance updated": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081872
+      }
+    ],
+    "10.3 Test page load with pre-populated `localStorage`: all stored transactions displayed, balance correct, chart rendered with correct labels": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603081951
+      }
+    ],
+    "10.4 Test page load with corrupt `localStorage` value: empty state shown, `#error-banner` visible, app remains fully usable (can add and delete)": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082034
+      }
+    ],
+    "11.1 Seed mock `localStorage` with 10,000 transactions; measure time from `StorageManager.load()` to `Renderer.render()` completion; assert < 2,000ms": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082117
+      }
+    ],
+    "11.2 With 10,000 transactions loaded, measure single add and delete DOM update time; assert each < 200ms": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082203
+      }
+    ],
+    "12.1 Implement base styles: CSS reset (`box-sizing: border-box`), typography, color palette, and component styles for `#balance-display`, `#transaction-form`, and `#error-banner`": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082289
+      }
+    ],
+    "12.2 Implement responsive two-column layout for ≥768px (form + chart side-by-side, transaction list full-width below) and single-column stack for <768px": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082375
+      }
+    ],
+    "12.3 Style `#transaction-list` with `max-height: 400px`, `overflow-y: auto`, and `contain: strict`; style empty-state placeholder; style delete buttons": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082457
+      }
+    ],
+    "12.4 Style inline validation errors (`.field-error`) and the `#char-counter` indicator": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082533
+      }
+    ],
+    "13.1 Audit `js/app.js` and `index.html` to confirm only standard Web APIs are used (no vendor prefixes); add `localStorage` availability detection guard on startup": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082608
+      }
+    ],
+    "13.2 Verify Chart.js local fallback is configured: if CDN script fails to load, the app loads a local copy (or displays `#chart-fallback`); confirm no uncaught errors appear in the console when Chart.js is unavailable": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082693
+      }
+    ],
+    "14. Final checkpoint — all tests pass and feature is complete": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783603082768
+      }
+    ],
+    "2. Implement `StorageManager` module": [
+      {
+        "executionId": "8e485e55-1ab2-4dd5-a0cc-bf4c3bfebc84",
+        "chatSessionId": "sess_da3fc732-bd93-4a6b-a94e-e444fc96dac1",
+        "timestamp": 1783604560896
+      }
+    ]
+  }
+}
